@@ -1,0 +1,62 @@
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Databases & State
+*.db
+*.sqlite
+*.sqlite3
+
+# Large Datasets
+train_data.csv
+test_data.csv
+data/raw/*.csv
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated Logs, Models & Results
+*.log
+backend/logs/
+backend/models/*
+!backend/models/.gitkeep
+backend/results/*
+!backend/results/.gitkeep
+backend/data_store/*
+!backend/data_store/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Additional generated files
+*.log.*
+coverage/
+htmlcov/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# TypeScript generated files
+*.tsbuildinfo
