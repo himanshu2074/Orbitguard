@@ -33,8 +33,22 @@ data/processed/*
 # Generated Logs, Models & Results
 *.log
 backend/logs/
+
+# Keep active ML models; exclude older versions
 backend/models/*
 !backend/models/.gitkeep
+!backend/models/xgboost/
+!backend/models/lstm/
+!backend/models/transformer/
+
+backend/models/xgboost/*
+backend/models/lstm/*
+backend/models/transformer/*
+
+!backend/models/xgboost/v1.0.0-20261214T154504Z/
+!backend/models/lstm/v1.0.0-20261214T154504Z/
+!backend/models/transformer/v1.0.0-20261214T154504Z/
+
 backend/results/*
 !backend/results/.gitkeep
 backend/data_store/*
