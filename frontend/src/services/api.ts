@@ -13,7 +13,7 @@ import {
 } from "../types/system";
 
 const API_BASE =
-  (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? "http://127.0.0.1:8000";
+  (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? "https://orbitguard-e0sy.onrender.com";
 
 async function requestJson<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${API_BASE}${path}`, {
