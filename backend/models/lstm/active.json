@@ -1,0 +1,2480 @@
+{
+  "hyperparameters": {
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "batch_size": 128,
+    "max_seq_len": 24,
+    "seed": 42
+  },
+  "best_epoch": 4,
+  "loss_history": {
+    "metric": "RMSE",
+    "epochs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "train_loss": [
+      10.03412,
+      5.75687,
+      5.39126,
+      5.16297,
+      4.94555,
+      4.79653,
+      4.56262,
+      4.21361,
+      4.06115
+    ],
+    "val_loss": [
+      5.61325,
+      4.99912,
+      5.03558,
+      4.94263,
+      4.98856,
+      5.10782,
+      5.15393,
+      5.08014,
+      5.25794
+    ]
+  },
+  "horizon_metrics": {
+    "2.0": {
+      "horizon_days": 2.0,
+      "eligibility": {
+        "horizon_days": 2.0,
+        "total_events_inspected": 2631,
+        "eligible_events": 1805,
+        "dropped_no_prefix": 235,
+        "dropped_no_future": 591,
+        "dropped_invalid_target": 0,
+        "causal_prefix_rows": 20058
+      },
+      "metrics": {
+        "count": 1805,
+        "mae": 3.53531,
+        "rmse": 5.52722,
+        "r2": 0.42331,
+        "auroc_ge_m6": 0.84541,
+        "prauc_ge_m6": 0.0555,
+        "auroc_ge_m5": 0.9037
+      },
+      "risk_bands": [
+        {
+          "band": "Floor (-30.0)",
+          "count": 1440,
+          "mae": 2.32853,
+          "rmse": 3.65896
+        },
+        {
+          "band": "Low (-30.0, -6.0)",
+          "count": 345,
+          "mae": 7.95322,
+          "rmse": 9.53486
+        },
+        {
+          "band": "Moderate [-6.0, -5.0)",
+          "count": 13,
+          "mae": 14.48814,
+          "rmse": 15.41134
+        },
+        {
+          "band": "High/Critical (>= -5.0)",
+          "count": 7,
+          "mae": 13.70643,
+          "rmse": 14.20041
+        }
+      ]
+    },
+    "1.0": {
+      "horizon_days": 1.0,
+      "eligibility": {
+        "horizon_days": 1.0,
+        "total_events_inspected": 2631,
+        "eligible_events": 1808,
+        "dropped_no_prefix": 107,
+        "dropped_no_future": 716,
+        "dropped_invalid_target": 0,
+        "causal_prefix_rows": 24201
+      },
+      "metrics": {
+        "count": 1808,
+        "mae": 2.93492,
+        "rmse": 4.78879,
+        "r2": 0.51729,
+        "auroc_ge_m6": 0.9045,
+        "prauc_ge_m6": 0.12687,
+        "auroc_ge_m5": 0.89752
+      },
+      "risk_bands": [
+        {
+          "band": "Floor (-30.0)",
+          "count": 1480,
+          "mae": 1.89952,
+          "rmse": 2.99365
+        },
+        {
+          "band": "Low (-30.0, -6.0)",
+          "count": 310,
+          "mae": 7.30423,
+          "rmse": 8.92097
+        },
+        {
+          "band": "Moderate [-6.0, -5.0)",
+          "count": 12,
+          "mae": 12.45153,
+          "rmse": 13.55927
+        },
+        {
+          "band": "High/Critical (>= -5.0)",
+          "count": 6,
+          "mae": 13.55459,
+          "rmse": 14.83922
+        }
+      ]
+    },
+    "0.5": {
+      "horizon_days": 0.5,
+      "eligibility": {
+        "horizon_days": 0.5,
+        "total_events_inspected": 2631,
+        "eligible_events": 1760,
+        "dropped_no_prefix": 51,
+        "dropped_no_future": 820,
+        "dropped_invalid_target": 0,
+        "causal_prefix_rows": 26058
+      },
+      "metrics": {
+        "count": 1760,
+        "mae": 2.71938,
+        "rmse": 4.43717,
+        "r2": 0.58047,
+        "auroc_ge_m6": 0.92312,
+        "prauc_ge_m6": 0.1521,
+        "auroc_ge_m5": 0.92194
+      },
+      "risk_bands": [
+        {
+          "band": "Floor (-30.0)",
+          "count": 1444,
+          "mae": 1.72373,
+          "rmse": 2.65137
+        },
+        {
+          "band": "Low (-30.0, -6.0)",
+          "count": 299,
+          "mae": 7.02801,
+          "rmse": 8.51376
+        },
+        {
+          "band": "Moderate [-6.0, -5.0)",
+          "count": 12,
+          "mae": 11.36875,
+          "rmse": 12.63666
+        },
+        {
+          "band": "High/Critical (>= -5.0)",
+          "count": 5,
+          "mae": 11.84834,
+          "rmse": 13.50417
+        }
+      ]
+    }
+  },
+  "primary_horizon_days": 2.0,
+  "primary_metrics": {
+    "count": 1805,
+    "mae": 3.53531,
+    "rmse": 5.52722,
+    "r2": 0.42331,
+    "auroc_ge_m6": 0.84541,
+    "prauc_ge_m6": 0.0555,
+    "auroc_ge_m5": 0.9037
+  },
+  "risk_bands_h2": [
+    {
+      "band": "Floor (-30.0)",
+      "count": 1440,
+      "mae": 2.32853,
+      "rmse": 3.65896
+    },
+    {
+      "band": "Low (-30.0, -6.0)",
+      "count": 345,
+      "mae": 7.95322,
+      "rmse": 9.53486
+    },
+    {
+      "band": "Moderate [-6.0, -5.0)",
+      "count": 13,
+      "mae": 14.48814,
+      "rmse": 15.41134
+    },
+    {
+      "band": "High/Critical (>= -5.0)",
+      "count": 7,
+      "mae": 13.70643,
+      "rmse": 14.20041
+    }
+  ],
+  "residuals_h2": [
+    {
+      "bin_start": -24.181,
+      "bin_end": -22.379,
+      "bin_center": -23.28,
+      "count": 1
+    },
+    {
+      "bin_start": -22.379,
+      "bin_end": -20.576,
+      "bin_center": -21.477,
+      "count": 4
+    },
+    {
+      "bin_start": -20.576,
+      "bin_end": -18.773,
+      "bin_center": -19.674,
+      "count": 9
+    },
+    {
+      "bin_start": -18.773,
+      "bin_end": -16.97,
+      "bin_center": -17.871,
+      "count": 11
+    },
+    {
+      "bin_start": -16.97,
+      "bin_end": -15.167,
+      "bin_center": -16.069,
+      "count": 24
+    },
+    {
+      "bin_start": -15.167,
+      "bin_end": -13.364,
+      "bin_center": -14.266,
+      "count": 30
+    },
+    {
+      "bin_start": -13.364,
+      "bin_end": -11.561,
+      "bin_center": -12.463,
+      "count": 20
+    },
+    {
+      "bin_start": -11.561,
+      "bin_end": -9.759,
+      "bin_center": -10.66,
+      "count": 36
+    },
+    {
+      "bin_start": -9.759,
+      "bin_end": -7.956,
+      "bin_center": -8.857,
+      "count": 29
+    },
+    {
+      "bin_start": -7.956,
+      "bin_end": -6.153,
+      "bin_center": -7.054,
+      "count": 39
+    },
+    {
+      "bin_start": -6.153,
+      "bin_end": -4.35,
+      "bin_center": -5.251,
+      "count": 46
+    },
+    {
+      "bin_start": -4.35,
+      "bin_end": -2.547,
+      "bin_center": -3.449,
+      "count": 46
+    },
+    {
+      "bin_start": -2.547,
+      "bin_end": -0.744,
+      "bin_center": -1.646,
+      "count": 17
+    },
+    {
+      "bin_start": -0.744,
+      "bin_end": 1.059,
+      "bin_center": 0.157,
+      "count": 355
+    },
+    {
+      "bin_start": 1.059,
+      "bin_end": 2.861,
+      "bin_center": 1.96,
+      "count": 873
+    },
+    {
+      "bin_start": 2.861,
+      "bin_end": 4.664,
+      "bin_center": 3.763,
+      "count": 82
+    },
+    {
+      "bin_start": 4.664,
+      "bin_end": 6.467,
+      "bin_center": 5.566,
+      "count": 56
+    },
+    {
+      "bin_start": 6.467,
+      "bin_end": 8.27,
+      "bin_center": 7.369,
+      "count": 40
+    },
+    {
+      "bin_start": 8.27,
+      "bin_end": 10.073,
+      "bin_center": 9.171,
+      "count": 31
+    },
+    {
+      "bin_start": 10.073,
+      "bin_end": 11.876,
+      "bin_center": 10.974,
+      "count": 14
+    },
+    {
+      "bin_start": 11.876,
+      "bin_end": 13.679,
+      "bin_center": 12.777,
+      "count": 15
+    },
+    {
+      "bin_start": 13.679,
+      "bin_end": 15.481,
+      "bin_center": 14.58,
+      "count": 14
+    },
+    {
+      "bin_start": 15.481,
+      "bin_end": 17.284,
+      "bin_center": 16.383,
+      "count": 10
+    },
+    {
+      "bin_start": 17.284,
+      "bin_end": 19.087,
+      "bin_center": 18.186,
+      "count": 3
+    }
+  ],
+  "actual_vs_predicted_h2": [
+    {
+      "event_uid": "train_10000",
+      "actual": -21.0583,
+      "predicted": -23.3033,
+      "error": -2.245
+    },
+    {
+      "event_uid": "train_1005",
+      "actual": -30.0,
+      "predicted": -18.7249,
+      "error": 11.2751
+    },
+    {
+      "event_uid": "train_1009",
+      "actual": -30.0,
+      "predicted": -29.2348,
+      "error": 0.7652
+    },
+    {
+      "event_uid": "train_10109",
+      "actual": -30.0,
+      "predicted": -28.9688,
+      "error": 1.0312
+    },
+    {
+      "event_uid": "train_10125",
+      "actual": -30.0,
+      "predicted": -28.9007,
+      "error": 1.0993
+    },
+    {
+      "event_uid": "train_10137",
+      "actual": -11.7749,
+      "predicted": -28.0044,
+      "error": -16.2295
+    },
+    {
+      "event_uid": "train_10187",
+      "actual": -30.0,
+      "predicted": -23.1524,
+      "error": 6.8476
+    },
+    {
+      "event_uid": "train_10217",
+      "actual": -30.0,
+      "predicted": -28.8356,
+      "error": 1.1644
+    },
+    {
+      "event_uid": "train_1024",
+      "actual": -29.9485,
+      "predicted": -28.8449,
+      "error": 1.1036
+    },
+    {
+      "event_uid": "train_1026",
+      "actual": -30.0,
+      "predicted": -29.1903,
+      "error": 0.8097
+    },
+    {
+      "event_uid": "train_10280",
+      "actual": -30.0,
+      "predicted": -27.2838,
+      "error": 2.7162
+    },
+    {
+      "event_uid": "train_10308",
+      "actual": -7.2886,
+      "predicted": -21.4797,
+      "error": -14.1911
+    },
+    {
+      "event_uid": "train_10352",
+      "actual": -11.9702,
+      "predicted": -26.5045,
+      "error": -14.5343
+    },
+    {
+      "event_uid": "train_10389",
+      "actual": -9.2965,
+      "predicted": -24.0412,
+      "error": -14.7447
+    },
+    {
+      "event_uid": "train_10448",
+      "actual": -13.9714,
+      "predicted": -12.5852,
+      "error": 1.3862
+    },
+    {
+      "event_uid": "train_10470",
+      "actual": -30.0,
+      "predicted": -28.9574,
+      "error": 1.0426
+    },
+    {
+      "event_uid": "train_10505",
+      "actual": -30.0,
+      "predicted": -28.9786,
+      "error": 1.0214
+    },
+    {
+      "event_uid": "train_10534",
+      "actual": -30.0,
+      "predicted": -28.8063,
+      "error": 1.1937
+    },
+    {
+      "event_uid": "train_10596",
+      "actual": -30.0,
+      "predicted": -28.9,
+      "error": 1.1
+    },
+    {
+      "event_uid": "train_10630",
+      "actual": -30.0,
+      "predicted": -28.4864,
+      "error": 1.5136
+    },
+    {
+      "event_uid": "train_10691",
+      "actual": -30.0,
+      "predicted": -28.9699,
+      "error": 1.0301
+    },
+    {
+      "event_uid": "train_10721",
+      "actual": -30.0,
+      "predicted": -28.4806,
+      "error": 1.5194
+    },
+    {
+      "event_uid": "train_10747",
+      "actual": -30.0,
+      "predicted": -29.2705,
+      "error": 0.7295
+    },
+    {
+      "event_uid": "train_10797",
+      "actual": -30.0,
+      "predicted": -28.7515,
+      "error": 1.2485
+    },
+    {
+      "event_uid": "train_10849",
+      "actual": -5.1479,
+      "predicted": -13.6887,
+      "error": -8.5408
+    },
+    {
+      "event_uid": "train_10879",
+      "actual": -7.3808,
+      "predicted": -24.1519,
+      "error": -16.7711
+    },
+    {
+      "event_uid": "train_10898",
+      "actual": -30.0,
+      "predicted": -28.724,
+      "error": 1.276
+    },
+    {
+      "event_uid": "train_10920",
+      "actual": -30.0,
+      "predicted": -27.4395,
+      "error": 2.5605
+    },
+    {
+      "event_uid": "train_10946",
+      "actual": -6.1679,
+      "predicted": -15.976,
+      "error": -9.8082
+    },
+    {
+      "event_uid": "train_10972",
+      "actual": -30.0,
+      "predicted": -27.4996,
+      "error": 2.5004
+    },
+    {
+      "event_uid": "train_11026",
+      "actual": -30.0,
+      "predicted": -28.7744,
+      "error": 1.2256
+    },
+    {
+      "event_uid": "train_11079",
+      "actual": -16.8582,
+      "predicted": -12.8807,
+      "error": 3.9776
+    },
+    {
+      "event_uid": "train_1110",
+      "actual": -30.0,
+      "predicted": -28.6406,
+      "error": 1.3594
+    },
+    {
+      "event_uid": "train_11132",
+      "actual": -30.0,
+      "predicted": -29.129,
+      "error": 0.871
+    },
+    {
+      "event_uid": "train_11156",
+      "actual": -30.0,
+      "predicted": -28.7959,
+      "error": 1.2041
+    },
+    {
+      "event_uid": "train_11192",
+      "actual": -30.0,
+      "predicted": -28.944,
+      "error": 1.056
+    },
+    {
+      "event_uid": "train_11224",
+      "actual": -30.0,
+      "predicted": -28.7826,
+      "error": 1.2174
+    },
+    {
+      "event_uid": "train_11256",
+      "actual": -30.0,
+      "predicted": -28.7711,
+      "error": 1.2289
+    },
+    {
+      "event_uid": "train_11279",
+      "actual": -13.9714,
+      "predicted": -12.8392,
+      "error": 1.1322
+    },
+    {
+      "event_uid": "train_11309",
+      "actual": -30.0,
+      "predicted": -20.0309,
+      "error": 9.9691
+    },
+    {
+      "event_uid": "train_11331",
+      "actual": -30.0,
+      "predicted": -28.3831,
+      "error": 1.6169
+    },
+    {
+      "event_uid": "train_11372",
+      "actual": -30.0,
+      "predicted": -29.1878,
+      "error": 0.8122
+    },
+    {
+      "event_uid": "train_11404",
+      "actual": -30.0,
+      "predicted": -27.2177,
+      "error": 2.7823
+    },
+    {
+      "event_uid": "train_11463",
+      "actual": -30.0,
+      "predicted": -28.9125,
+      "error": 1.0875
+    },
+    {
+      "event_uid": "train_11495",
+      "actual": -14.8022,
+      "predicted": -28.1924,
+      "error": -13.3902
+    },
+    {
+      "event_uid": "train_11545",
+      "actual": -30.0,
+      "predicted": -28.8104,
+      "error": 1.1896
+    },
+    {
+      "event_uid": "train_11577",
+      "actual": -30.0,
+      "predicted": -28.9242,
+      "error": 1.0758
+    },
+    {
+      "event_uid": "train_11633",
+      "actual": -30.0,
+      "predicted": -28.9111,
+      "error": 1.0889
+    },
+    {
+      "event_uid": "train_11668",
+      "actual": -13.9714,
+      "predicted": -13.3035,
+      "error": 0.6679
+    },
+    {
+      "event_uid": "train_11688",
+      "actual": -30.0,
+      "predicted": -28.552,
+      "error": 1.448
+    },
+    {
+      "event_uid": "train_11708",
+      "actual": -30.0,
+      "predicted": -28.8123,
+      "error": 1.1877
+    },
+    {
+      "event_uid": "train_11742",
+      "actual": -30.0,
+      "predicted": -28.8038,
+      "error": 1.1962
+    },
+    {
+      "event_uid": "train_11761",
+      "actual": -13.9714,
+      "predicted": -12.1745,
+      "error": 1.7969
+    },
+    {
+      "event_uid": "train_11782",
+      "actual": -9.9586,
+      "predicted": -13.7278,
+      "error": -3.7692
+    },
+    {
+      "event_uid": "train_11813",
+      "actual": -30.0,
+      "predicted": -27.5298,
+      "error": 2.4702
+    },
+    {
+      "event_uid": "train_11838",
+      "actual": -30.0,
+      "predicted": -28.8504,
+      "error": 1.1496
+    },
+    {
+      "event_uid": "train_11896",
+      "actual": -30.0,
+      "predicted": -28.4305,
+      "error": 1.5695
+    },
+    {
+      "event_uid": "train_11931",
+      "actual": -30.0,
+      "predicted": -28.4547,
+      "error": 1.5453
+    },
+    {
+      "event_uid": "train_11948",
+      "actual": -30.0,
+      "predicted": -28.5352,
+      "error": 1.4648
+    },
+    {
+      "event_uid": "train_11988",
+      "actual": -30.0,
+      "predicted": -24.4141,
+      "error": 5.5859
+    },
+    {
+      "event_uid": "train_12030",
+      "actual": -30.0,
+      "predicted": -29.0508,
+      "error": 0.9492
+    },
+    {
+      "event_uid": "train_12049",
+      "actual": -6.0889,
+      "predicted": -22.4465,
+      "error": -16.3576
+    },
+    {
+      "event_uid": "train_12089",
+      "actual": -30.0,
+      "predicted": -28.6775,
+      "error": 1.3225
+    },
+    {
+      "event_uid": "train_12110",
+      "actual": -7.6662,
+      "predicted": -13.7224,
+      "error": -6.0563
+    },
+    {
+      "event_uid": "train_12149",
+      "actual": -30.0,
+      "predicted": -28.959,
+      "error": 1.041
+    },
+    {
+      "event_uid": "train_12180",
+      "actual": -30.0,
+      "predicted": -28.9936,
+      "error": 1.0064
+    },
+    {
+      "event_uid": "train_12230",
+      "actual": -30.0,
+      "predicted": -28.9464,
+      "error": 1.0536
+    },
+    {
+      "event_uid": "train_12293",
+      "actual": -30.0,
+      "predicted": -28.6712,
+      "error": 1.3288
+    },
+    {
+      "event_uid": "train_12332",
+      "actual": -30.0,
+      "predicted": -29.0352,
+      "error": 0.9648
+    },
+    {
+      "event_uid": "train_12412",
+      "actual": -30.0,
+      "predicted": -28.7651,
+      "error": 1.2349
+    },
+    {
+      "event_uid": "train_12445",
+      "actual": -30.0,
+      "predicted": -28.94,
+      "error": 1.06
+    },
+    {
+      "event_uid": "train_12480",
+      "actual": -30.0,
+      "predicted": -28.7391,
+      "error": 1.2609
+    },
+    {
+      "event_uid": "train_12538",
+      "actual": -30.0,
+      "predicted": -28.8889,
+      "error": 1.1111
+    },
+    {
+      "event_uid": "train_12558",
+      "actual": -8.4921,
+      "predicted": -18.525,
+      "error": -10.0329
+    },
+    {
+      "event_uid": "train_12586",
+      "actual": -30.0,
+      "predicted": -27.8634,
+      "error": 2.1366
+    },
+    {
+      "event_uid": "train_12604",
+      "actual": -30.0,
+      "predicted": -26.2227,
+      "error": 3.7773
+    },
+    {
+      "event_uid": "train_12686",
+      "actual": -30.0,
+      "predicted": -28.7982,
+      "error": 1.2018
+    },
+    {
+      "event_uid": "train_12740",
+      "actual": -30.0,
+      "predicted": -23.7373,
+      "error": 6.2627
+    },
+    {
+      "event_uid": "train_1276",
+      "actual": -13.5659,
+      "predicted": -11.6142,
+      "error": 1.9517
+    },
+    {
+      "event_uid": "train_12790",
+      "actual": -30.0,
+      "predicted": -28.5472,
+      "error": 1.4528
+    },
+    {
+      "event_uid": "train_12812",
+      "actual": -30.0,
+      "predicted": -29.3837,
+      "error": 0.6163
+    },
+    {
+      "event_uid": "train_12859",
+      "actual": -25.2637,
+      "predicted": -27.249,
+      "error": -1.9853
+    },
+    {
+      "event_uid": "train_12887",
+      "actual": -30.0,
+      "predicted": -28.5254,
+      "error": 1.4746
+    },
+    {
+      "event_uid": "train_129",
+      "actual": -30.0,
+      "predicted": -28.991,
+      "error": 1.009
+    },
+    {
+      "event_uid": "train_12920",
+      "actual": -30.0,
+      "predicted": -28.7478,
+      "error": 1.2522
+    },
+    {
+      "event_uid": "train_12943",
+      "actual": -30.0,
+      "predicted": -29.009,
+      "error": 0.991
+    },
+    {
+      "event_uid": "train_12976",
+      "actual": -30.0,
+      "predicted": -28.8852,
+      "error": 1.1148
+    },
+    {
+      "event_uid": "train_13000",
+      "actual": -30.0,
+      "predicted": -23.211,
+      "error": 6.789
+    },
+    {
+      "event_uid": "train_13026",
+      "actual": -10.366,
+      "predicted": -28.7222,
+      "error": -18.3562
+    },
+    {
+      "event_uid": "train_13053",
+      "actual": -30.0,
+      "predicted": -28.9757,
+      "error": 1.0243
+    },
+    {
+      "event_uid": "train_13082",
+      "actual": -10.83,
+      "predicted": -13.8487,
+      "error": -3.0187
+    },
+    {
+      "event_uid": "train_13108",
+      "actual": -30.0,
+      "predicted": -28.8921,
+      "error": 1.1079
+    },
+    {
+      "event_uid": "train_13134",
+      "actual": -30.0,
+      "predicted": -28.8417,
+      "error": 1.1583
+    },
+    {
+      "event_uid": "train_13150",
+      "actual": -30.0,
+      "predicted": -28.9466,
+      "error": 1.0534
+    },
+    {
+      "event_uid": "train_137",
+      "actual": -30.0,
+      "predicted": -29.3703,
+      "error": 0.6297
+    },
+    {
+      "event_uid": "train_1408",
+      "actual": -5.3448,
+      "predicted": -15.2929,
+      "error": -9.9481
+    },
+    {
+      "event_uid": "train_1430",
+      "actual": -30.0,
+      "predicted": -28.9387,
+      "error": 1.0613
+    },
+    {
+      "event_uid": "train_1475",
+      "actual": -30.0,
+      "predicted": -29.1018,
+      "error": 0.8982
+    },
+    {
+      "event_uid": "train_1537",
+      "actual": -6.706,
+      "predicted": -13.9547,
+      "error": -7.2487
+    },
+    {
+      "event_uid": "train_1587",
+      "actual": -30.0,
+      "predicted": -29.0327,
+      "error": 0.9673
+    },
+    {
+      "event_uid": "train_1618",
+      "actual": -30.0,
+      "predicted": -27.2975,
+      "error": 2.7025
+    },
+    {
+      "event_uid": "train_1639",
+      "actual": -30.0,
+      "predicted": -20.7444,
+      "error": 9.2556
+    },
+    {
+      "event_uid": "train_1669",
+      "actual": -30.0,
+      "predicted": -28.4616,
+      "error": 1.5384
+    },
+    {
+      "event_uid": "train_1739",
+      "actual": -30.0,
+      "predicted": -28.5986,
+      "error": 1.4014
+    },
+    {
+      "event_uid": "train_1775",
+      "actual": -11.9292,
+      "predicted": -17.122,
+      "error": -5.1928
+    },
+    {
+      "event_uid": "train_1825",
+      "actual": -21.4567,
+      "predicted": -26.3279,
+      "error": -4.8712
+    },
+    {
+      "event_uid": "train_1850",
+      "actual": -30.0,
+      "predicted": -29.0371,
+      "error": 0.9629
+    },
+    {
+      "event_uid": "train_1898",
+      "actual": -8.0478,
+      "predicted": -11.1649,
+      "error": -3.1171
+    },
+    {
+      "event_uid": "train_1912",
+      "actual": -6.8386,
+      "predicted": -12.5864,
+      "error": -5.7478
+    },
+    {
+      "event_uid": "train_1946",
+      "actual": -14.1876,
+      "predicted": -22.7076,
+      "error": -8.5199
+    },
+    {
+      "event_uid": "train_198",
+      "actual": -30.0,
+      "predicted": -28.5645,
+      "error": 1.4355
+    },
+    {
+      "event_uid": "train_2027",
+      "actual": -30.0,
+      "predicted": -27.5183,
+      "error": 2.4817
+    },
+    {
+      "event_uid": "train_2053",
+      "actual": -30.0,
+      "predicted": -28.6384,
+      "error": 1.3616
+    },
+    {
+      "event_uid": "train_2155",
+      "actual": -30.0,
+      "predicted": -28.7883,
+      "error": 1.2117
+    },
+    {
+      "event_uid": "train_2183",
+      "actual": -30.0,
+      "predicted": -28.9194,
+      "error": 1.0806
+    },
+    {
+      "event_uid": "train_2210",
+      "actual": -6.7277,
+      "predicted": -23.7131,
+      "error": -16.9854
+    },
+    {
+      "event_uid": "train_2253",
+      "actual": -30.0,
+      "predicted": -29.1478,
+      "error": 0.8522
+    },
+    {
+      "event_uid": "train_2294",
+      "actual": -6.8972,
+      "predicted": -13.6327,
+      "error": -6.7355
+    },
+    {
+      "event_uid": "train_2339",
+      "actual": -30.0,
+      "predicted": -28.4916,
+      "error": 1.5084
+    },
+    {
+      "event_uid": "train_2367",
+      "actual": -8.1983,
+      "predicted": -27.6015,
+      "error": -19.4032
+    },
+    {
+      "event_uid": "train_2392",
+      "actual": -9.9996,
+      "predicted": -20.2074,
+      "error": -10.2078
+    },
+    {
+      "event_uid": "train_2433",
+      "actual": -10.9772,
+      "predicted": -21.5838,
+      "error": -10.6067
+    },
+    {
+      "event_uid": "train_2494",
+      "actual": -30.0,
+      "predicted": -28.6972,
+      "error": 1.3028
+    },
+    {
+      "event_uid": "train_2504",
+      "actual": -30.0,
+      "predicted": -28.7142,
+      "error": 1.2858
+    },
+    {
+      "event_uid": "train_2536",
+      "actual": -30.0,
+      "predicted": -28.8263,
+      "error": 1.1737
+    },
+    {
+      "event_uid": "train_2562",
+      "actual": -30.0,
+      "predicted": -28.865,
+      "error": 1.135
+    },
+    {
+      "event_uid": "train_2590",
+      "actual": -30.0,
+      "predicted": -28.9232,
+      "error": 1.0768
+    },
+    {
+      "event_uid": "train_2617",
+      "actual": -30.0,
+      "predicted": -25.2822,
+      "error": 4.7178
+    },
+    {
+      "event_uid": "train_2631",
+      "actual": -30.0,
+      "predicted": -29.0062,
+      "error": 0.9938
+    },
+    {
+      "event_uid": "train_2657",
+      "actual": -30.0,
+      "predicted": -28.9384,
+      "error": 1.0616
+    },
+    {
+      "event_uid": "train_2684",
+      "actual": -30.0,
+      "predicted": -28.8201,
+      "error": 1.1799
+    },
+    {
+      "event_uid": "train_274",
+      "actual": -30.0,
+      "predicted": -21.5922,
+      "error": 8.4078
+    },
+    {
+      "event_uid": "train_2769",
+      "actual": -9.5103,
+      "predicted": -16.3591,
+      "error": -6.8488
+    },
+    {
+      "event_uid": "train_2782",
+      "actual": -30.0,
+      "predicted": -28.2313,
+      "error": 1.7687
+    },
+    {
+      "event_uid": "train_2821",
+      "actual": -30.0,
+      "predicted": -28.8419,
+      "error": 1.1581
+    },
+    {
+      "event_uid": "train_2850",
+      "actual": -8.2415,
+      "predicted": -22.6201,
+      "error": -14.3786
+    },
+    {
+      "event_uid": "train_2870",
+      "actual": -30.0,
+      "predicted": -27.3624,
+      "error": 2.6376
+    },
+    {
+      "event_uid": "train_2900",
+      "actual": -30.0,
+      "predicted": -29.0018,
+      "error": 0.9982
+    },
+    {
+      "event_uid": "train_2936",
+      "actual": -9.4058,
+      "predicted": -21.127,
+      "error": -11.7212
+    },
+    {
+      "event_uid": "train_2962",
+      "actual": -30.0,
+      "predicted": -28.3736,
+      "error": 1.6264
+    },
+    {
+      "event_uid": "train_2987",
+      "actual": -30.0,
+      "predicted": -28.3149,
+      "error": 1.6851
+    },
+    {
+      "event_uid": "train_3014",
+      "actual": -30.0,
+      "predicted": -22.0989,
+      "error": 7.9011
+    },
+    {
+      "event_uid": "train_3042",
+      "actual": -7.1109,
+      "predicted": -11.6662,
+      "error": -4.5553
+    },
+    {
+      "event_uid": "train_3077",
+      "actual": -30.0,
+      "predicted": -28.9116,
+      "error": 1.0884
+    },
+    {
+      "event_uid": "train_3083",
+      "actual": -30.0,
+      "predicted": -28.8726,
+      "error": 1.1274
+    },
+    {
+      "event_uid": "train_3136",
+      "actual": -30.0,
+      "predicted": -28.7739,
+      "error": 1.2261
+    },
+    {
+      "event_uid": "train_3168",
+      "actual": -25.0304,
+      "predicted": -28.1025,
+      "error": -3.0722
+    },
+    {
+      "event_uid": "train_3193",
+      "actual": -30.0,
+      "predicted": -28.7149,
+      "error": 1.2851
+    },
+    {
+      "event_uid": "train_3251",
+      "actual": -30.0,
+      "predicted": -28.9102,
+      "error": 1.0898
+    },
+    {
+      "event_uid": "train_3285",
+      "actual": -30.0,
+      "predicted": -28.6743,
+      "error": 1.3257
+    },
+    {
+      "event_uid": "train_3342",
+      "actual": -30.0,
+      "predicted": -28.569,
+      "error": 1.431
+    },
+    {
+      "event_uid": "train_3360",
+      "actual": -30.0,
+      "predicted": -28.8517,
+      "error": 1.1483
+    },
+    {
+      "event_uid": "train_3396",
+      "actual": -30.0,
+      "predicted": -27.3426,
+      "error": 2.6574
+    },
+    {
+      "event_uid": "train_3416",
+      "actual": -30.0,
+      "predicted": -28.3416,
+      "error": 1.6584
+    },
+    {
+      "event_uid": "train_3452",
+      "actual": -30.0,
+      "predicted": -25.2404,
+      "error": 4.7596
+    },
+    {
+      "event_uid": "train_3487",
+      "actual": -30.0,
+      "predicted": -28.7558,
+      "error": 1.2442
+    },
+    {
+      "event_uid": "train_3499",
+      "actual": -30.0,
+      "predicted": -29.0407,
+      "error": 0.9593
+    },
+    {
+      "event_uid": "train_351",
+      "actual": -30.0,
+      "predicted": -28.8645,
+      "error": 1.1355
+    },
+    {
+      "event_uid": "train_3558",
+      "actual": -30.0,
+      "predicted": -28.9838,
+      "error": 1.0162
+    },
+    {
+      "event_uid": "train_3589",
+      "actual": -30.0,
+      "predicted": -26.5373,
+      "error": 3.4627
+    },
+    {
+      "event_uid": "train_3626",
+      "actual": -30.0,
+      "predicted": -28.6422,
+      "error": 1.3578
+    },
+    {
+      "event_uid": "train_3653",
+      "actual": -30.0,
+      "predicted": -28.952,
+      "error": 1.048
+    },
+    {
+      "event_uid": "train_3692",
+      "actual": -30.0,
+      "predicted": -28.5932,
+      "error": 1.4068
+    },
+    {
+      "event_uid": "train_371",
+      "actual": -30.0,
+      "predicted": -27.2437,
+      "error": 2.7563
+    },
+    {
+      "event_uid": "train_3742",
+      "actual": -30.0,
+      "predicted": -28.8479,
+      "error": 1.1521
+    },
+    {
+      "event_uid": "train_3757",
+      "actual": -30.0,
+      "predicted": -29.2639,
+      "error": 0.7361
+    },
+    {
+      "event_uid": "train_3789",
+      "actual": -30.0,
+      "predicted": -28.8892,
+      "error": 1.1108
+    },
+    {
+      "event_uid": "train_3813",
+      "actual": -30.0,
+      "predicted": -28.9898,
+      "error": 1.0102
+    },
+    {
+      "event_uid": "train_3834",
+      "actual": -30.0,
+      "predicted": -28.8254,
+      "error": 1.1746
+    },
+    {
+      "event_uid": "train_3853",
+      "actual": -30.0,
+      "predicted": -27.1005,
+      "error": 2.8995
+    },
+    {
+      "event_uid": "train_39",
+      "actual": -7.6455,
+      "predicted": -18.8334,
+      "error": -11.1879
+    },
+    {
+      "event_uid": "train_3920",
+      "actual": -30.0,
+      "predicted": -28.1563,
+      "error": 1.8437
+    },
+    {
+      "event_uid": "train_3944",
+      "actual": -8.1915,
+      "predicted": -12.8764,
+      "error": -4.6849
+    },
+    {
+      "event_uid": "train_3975",
+      "actual": -30.0,
+      "predicted": -28.9591,
+      "error": 1.0409
+    },
+    {
+      "event_uid": "train_4042",
+      "actual": -7.5791,
+      "predicted": -12.6411,
+      "error": -5.0621
+    },
+    {
+      "event_uid": "train_409",
+      "actual": -30.0,
+      "predicted": -28.9034,
+      "error": 1.0966
+    },
+    {
+      "event_uid": "train_414",
+      "actual": -30.0,
+      "predicted": -28.8042,
+      "error": 1.1958
+    },
+    {
+      "event_uid": "train_4174",
+      "actual": -30.0,
+      "predicted": -24.7949,
+      "error": 5.2051
+    },
+    {
+      "event_uid": "train_4243",
+      "actual": -29.6975,
+      "predicted": -28.0041,
+      "error": 1.6933
+    },
+    {
+      "event_uid": "train_4301",
+      "actual": -30.0,
+      "predicted": -29.0789,
+      "error": 0.9211
+    },
+    {
+      "event_uid": "train_433",
+      "actual": -30.0,
+      "predicted": -28.9863,
+      "error": 1.0137
+    },
+    {
+      "event_uid": "train_4368",
+      "actual": -30.0,
+      "predicted": -18.0637,
+      "error": 11.9363
+    },
+    {
+      "event_uid": "train_439",
+      "actual": -30.0,
+      "predicted": -29.1455,
+      "error": 0.8545
+    },
+    {
+      "event_uid": "train_4429",
+      "actual": -30.0,
+      "predicted": -27.2082,
+      "error": 2.7918
+    },
+    {
+      "event_uid": "train_4473",
+      "actual": -30.0,
+      "predicted": -29.0624,
+      "error": 0.9376
+    },
+    {
+      "event_uid": "train_4519",
+      "actual": -30.0,
+      "predicted": -28.908,
+      "error": 1.092
+    },
+    {
+      "event_uid": "train_4578",
+      "actual": -30.0,
+      "predicted": -27.6806,
+      "error": 2.3194
+    },
+    {
+      "event_uid": "train_4599",
+      "actual": -30.0,
+      "predicted": -28.6867,
+      "error": 1.3133
+    },
+    {
+      "event_uid": "train_4625",
+      "actual": -13.2434,
+      "predicted": -19.9852,
+      "error": -6.7418
+    },
+    {
+      "event_uid": "train_4662",
+      "actual": -30.0,
+      "predicted": -28.5275,
+      "error": 1.4725
+    },
+    {
+      "event_uid": "train_4699",
+      "actual": -23.9289,
+      "predicted": -29.096,
+      "error": -5.1671
+    },
+    {
+      "event_uid": "train_4720",
+      "actual": -5.83,
+      "predicted": -20.9646,
+      "error": -15.1346
+    },
+    {
+      "event_uid": "train_4767",
+      "actual": -14.6064,
+      "predicted": -25.9147,
+      "error": -11.3083
+    },
+    {
+      "event_uid": "train_4797",
+      "actual": -16.295,
+      "predicted": -27.4068,
+      "error": -11.1118
+    },
+    {
+      "event_uid": "train_4831",
+      "actual": -30.0,
+      "predicted": -28.88,
+      "error": 1.12
+    },
+    {
+      "event_uid": "train_4877",
+      "actual": -30.0,
+      "predicted": -28.8966,
+      "error": 1.1034
+    },
+    {
+      "event_uid": "train_4928",
+      "actual": -30.0,
+      "predicted": -28.7609,
+      "error": 1.2391
+    },
+    {
+      "event_uid": "train_4934",
+      "actual": -30.0,
+      "predicted": -28.8402,
+      "error": 1.1598
+    },
+    {
+      "event_uid": "train_4971",
+      "actual": -30.0,
+      "predicted": -28.6435,
+      "error": 1.3565
+    },
+    {
+      "event_uid": "train_5014",
+      "actual": -30.0,
+      "predicted": -28.838,
+      "error": 1.162
+    },
+    {
+      "event_uid": "train_5044",
+      "actual": -30.0,
+      "predicted": -28.2351,
+      "error": 1.7649
+    },
+    {
+      "event_uid": "train_5091",
+      "actual": -30.0,
+      "predicted": -28.7987,
+      "error": 1.2013
+    },
+    {
+      "event_uid": "train_5134",
+      "actual": -30.0,
+      "predicted": -28.7555,
+      "error": 1.2445
+    },
+    {
+      "event_uid": "train_5159",
+      "actual": -13.9408,
+      "predicted": -12.625,
+      "error": 1.3158
+    },
+    {
+      "event_uid": "train_5197",
+      "actual": -30.0,
+      "predicted": -21.8891,
+      "error": 8.1109
+    },
+    {
+      "event_uid": "train_521",
+      "actual": -30.0,
+      "predicted": -29.0304,
+      "error": 0.9696
+    },
+    {
+      "event_uid": "train_5259",
+      "actual": -30.0,
+      "predicted": -21.1436,
+      "error": 8.8564
+    },
+    {
+      "event_uid": "train_5315",
+      "actual": -30.0,
+      "predicted": -28.8919,
+      "error": 1.1081
+    },
+    {
+      "event_uid": "train_5356",
+      "actual": -30.0,
+      "predicted": -25.122,
+      "error": 4.878
+    },
+    {
+      "event_uid": "train_5377",
+      "actual": -30.0,
+      "predicted": -28.9828,
+      "error": 1.0172
+    },
+    {
+      "event_uid": "train_5405",
+      "actual": -30.0,
+      "predicted": -23.3511,
+      "error": 6.6489
+    },
+    {
+      "event_uid": "train_5458",
+      "actual": -30.0,
+      "predicted": -27.6304,
+      "error": 2.3696
+    },
+    {
+      "event_uid": "train_5475",
+      "actual": -30.0,
+      "predicted": -28.7932,
+      "error": 1.2068
+    },
+    {
+      "event_uid": "train_5521",
+      "actual": -30.0,
+      "predicted": -28.801,
+      "error": 1.199
+    },
+    {
+      "event_uid": "train_5562",
+      "actual": -30.0,
+      "predicted": -28.7478,
+      "error": 1.2522
+    },
+    {
+      "event_uid": "train_5581",
+      "actual": -6.1893,
+      "predicted": -11.4662,
+      "error": -5.2769
+    },
+    {
+      "event_uid": "train_5622",
+      "actual": -12.1377,
+      "predicted": -25.6098,
+      "error": -13.4721
+    },
+    {
+      "event_uid": "train_5641",
+      "actual": -19.4464,
+      "predicted": -26.0372,
+      "error": -6.5909
+    },
+    {
+      "event_uid": "train_5661",
+      "actual": -14.168,
+      "predicted": -28.0009,
+      "error": -13.8329
+    },
+    {
+      "event_uid": "train_570",
+      "actual": -30.0,
+      "predicted": -28.8415,
+      "error": 1.1585
+    },
+    {
+      "event_uid": "train_5766",
+      "actual": -30.0,
+      "predicted": -28.6543,
+      "error": 1.3457
+    },
+    {
+      "event_uid": "train_5813",
+      "actual": -30.0,
+      "predicted": -28.8365,
+      "error": 1.1635
+    },
+    {
+      "event_uid": "train_5828",
+      "actual": -30.0,
+      "predicted": -20.3628,
+      "error": 9.6372
+    },
+    {
+      "event_uid": "train_5841",
+      "actual": -30.0,
+      "predicted": -29.1064,
+      "error": 0.8936
+    },
+    {
+      "event_uid": "train_5870",
+      "actual": -30.0,
+      "predicted": -28.6952,
+      "error": 1.3048
+    },
+    {
+      "event_uid": "train_5934",
+      "actual": -30.0,
+      "predicted": -20.4758,
+      "error": 9.5242
+    },
+    {
+      "event_uid": "train_5972",
+      "actual": -30.0,
+      "predicted": -28.8369,
+      "error": 1.1631
+    },
+    {
+      "event_uid": "train_5990",
+      "actual": -30.0,
+      "predicted": -28.836,
+      "error": 1.164
+    },
+    {
+      "event_uid": "train_6028",
+      "actual": -30.0,
+      "predicted": -27.7028,
+      "error": 2.2972
+    },
+    {
+      "event_uid": "train_6038",
+      "actual": -30.0,
+      "predicted": -28.908,
+      "error": 1.092
+    },
+    {
+      "event_uid": "train_6069",
+      "actual": -13.9408,
+      "predicted": -12.8422,
+      "error": 1.0986
+    },
+    {
+      "event_uid": "train_6126",
+      "actual": -30.0,
+      "predicted": -28.4665,
+      "error": 1.5335
+    },
+    {
+      "event_uid": "train_6150",
+      "actual": -30.0,
+      "predicted": -28.911,
+      "error": 1.089
+    },
+    {
+      "event_uid": "train_6170",
+      "actual": -30.0,
+      "predicted": -28.8719,
+      "error": 1.1281
+    },
+    {
+      "event_uid": "train_6215",
+      "actual": -30.0,
+      "predicted": -29.0049,
+      "error": 0.9951
+    },
+    {
+      "event_uid": "train_6231",
+      "actual": -30.0,
+      "predicted": -28.8839,
+      "error": 1.1161
+    },
+    {
+      "event_uid": "train_6252",
+      "actual": -20.0811,
+      "predicted": -15.5494,
+      "error": 4.5316
+    },
+    {
+      "event_uid": "train_6318",
+      "actual": -10.1329,
+      "predicted": -28.5182,
+      "error": -18.3852
+    },
+    {
+      "event_uid": "train_6334",
+      "actual": -30.0,
+      "predicted": -23.0944,
+      "error": 6.9056
+    },
+    {
+      "event_uid": "train_636",
+      "actual": -30.0,
+      "predicted": -28.85,
+      "error": 1.15
+    },
+    {
+      "event_uid": "train_6387",
+      "actual": -30.0,
+      "predicted": -28.5896,
+      "error": 1.4104
+    },
+    {
+      "event_uid": "train_6433",
+      "actual": -11.0453,
+      "predicted": -13.6813,
+      "error": -2.6361
+    },
+    {
+      "event_uid": "train_6466",
+      "actual": -30.0,
+      "predicted": -20.574,
+      "error": 9.426
+    },
+    {
+      "event_uid": "train_6493",
+      "actual": -30.0,
+      "predicted": -28.9814,
+      "error": 1.0186
+    },
+    {
+      "event_uid": "train_6545",
+      "actual": -29.6276,
+      "predicted": -28.0002,
+      "error": 1.6275
+    },
+    {
+      "event_uid": "train_6573",
+      "actual": -30.0,
+      "predicted": -28.6056,
+      "error": 1.3944
+    },
+    {
+      "event_uid": "train_6585",
+      "actual": -30.0,
+      "predicted": -23.789,
+      "error": 6.211
+    },
+    {
+      "event_uid": "train_6629",
+      "actual": -30.0,
+      "predicted": -28.6009,
+      "error": 1.3991
+    },
+    {
+      "event_uid": "train_6645",
+      "actual": -19.1383,
+      "predicted": -28.3899,
+      "error": -9.2515
+    },
+    {
+      "event_uid": "train_6695",
+      "actual": -30.0,
+      "predicted": -23.7092,
+      "error": 6.2908
+    },
+    {
+      "event_uid": "train_6718",
+      "actual": -30.0,
+      "predicted": -28.2555,
+      "error": 1.7445
+    },
+    {
+      "event_uid": "train_6762",
+      "actual": -30.0,
+      "predicted": -28.9511,
+      "error": 1.0489
+    },
+    {
+      "event_uid": "train_68",
+      "actual": -30.0,
+      "predicted": -23.2569,
+      "error": 6.7431
+    },
+    {
+      "event_uid": "train_6825",
+      "actual": -30.0,
+      "predicted": -28.8861,
+      "error": 1.1139
+    },
+    {
+      "event_uid": "train_6862",
+      "actual": -30.0,
+      "predicted": -29.0626,
+      "error": 0.9374
+    },
+    {
+      "event_uid": "train_6892",
+      "actual": -30.0,
+      "predicted": -28.9749,
+      "error": 1.0251
+    },
+    {
+      "event_uid": "train_6920",
+      "actual": -30.0,
+      "predicted": -28.8836,
+      "error": 1.1164
+    },
+    {
+      "event_uid": "train_6949",
+      "actual": -10.4162,
+      "predicted": -13.1905,
+      "error": -2.7742
+    },
+    {
+      "event_uid": "train_6965",
+      "actual": -8.2635,
+      "predicted": -14.5005,
+      "error": -6.2369
+    },
+    {
+      "event_uid": "train_6988",
+      "actual": -30.0,
+      "predicted": -24.3719,
+      "error": 5.6281
+    },
+    {
+      "event_uid": "train_7003",
+      "actual": -30.0,
+      "predicted": -28.7462,
+      "error": 1.2538
+    },
+    {
+      "event_uid": "train_7030",
+      "actual": -13.5484,
+      "predicted": -28.6629,
+      "error": -15.1145
+    },
+    {
+      "event_uid": "train_7050",
+      "actual": -30.0,
+      "predicted": -28.1841,
+      "error": 1.8159
+    },
+    {
+      "event_uid": "train_7091",
+      "actual": -30.0,
+      "predicted": -23.9558,
+      "error": 6.0442
+    },
+    {
+      "event_uid": "train_7134",
+      "actual": -6.4756,
+      "predicted": -13.171,
+      "error": -6.6954
+    },
+    {
+      "event_uid": "train_7156",
+      "actual": -30.0,
+      "predicted": -28.963,
+      "error": 1.037
+    },
+    {
+      "event_uid": "train_7183",
+      "actual": -30.0,
+      "predicted": -29.2993,
+      "error": 0.7007
+    },
+    {
+      "event_uid": "train_7215",
+      "actual": -30.0,
+      "predicted": -27.4906,
+      "error": 2.5094
+    },
+    {
+      "event_uid": "train_7273",
+      "actual": -30.0,
+      "predicted": -28.2449,
+      "error": 1.7551
+    },
+    {
+      "event_uid": "train_7290",
+      "actual": -30.0,
+      "predicted": -28.7094,
+      "error": 1.2906
+    },
+    {
+      "event_uid": "train_7320",
+      "actual": -30.0,
+      "predicted": -28.6093,
+      "error": 1.3907
+    },
+    {
+      "event_uid": "train_7362",
+      "actual": -30.0,
+      "predicted": -28.5981,
+      "error": 1.4019
+    },
+    {
+      "event_uid": "train_7430",
+      "actual": -18.8851,
+      "predicted": -28.572,
+      "error": -9.687
+    },
+    {
+      "event_uid": "train_7469",
+      "actual": -30.0,
+      "predicted": -25.5497,
+      "error": 4.4503
+    },
+    {
+      "event_uid": "train_7492",
+      "actual": -30.0,
+      "predicted": -28.8049,
+      "error": 1.1951
+    },
+    {
+      "event_uid": "train_7519",
+      "actual": -20.2346,
+      "predicted": -21.4166,
+      "error": -1.1821
+    },
+    {
+      "event_uid": "train_755",
+      "actual": -30.0,
+      "predicted": -28.7112,
+      "error": 1.2888
+    },
+    {
+      "event_uid": "train_7584",
+      "actual": -14.4583,
+      "predicted": -24.8133,
+      "error": -10.355
+    },
+    {
+      "event_uid": "train_7626",
+      "actual": -30.0,
+      "predicted": -25.6155,
+      "error": 4.3845
+    },
+    {
+      "event_uid": "train_7656",
+      "actual": -30.0,
+      "predicted": -28.8861,
+      "error": 1.1139
+    },
+    {
+      "event_uid": "train_7706",
+      "actual": -30.0,
+      "predicted": -16.6296,
+      "error": 13.3704
+    },
+    {
+      "event_uid": "train_7744",
+      "actual": -30.0,
+      "predicted": -28.828,
+      "error": 1.172
+    },
+    {
+      "event_uid": "train_7788",
+      "actual": -30.0,
+      "predicted": -27.3058,
+      "error": 2.6942
+    },
+    {
+      "event_uid": "train_7798",
+      "actual": -6.2863,
+      "predicted": -17.9239,
+      "error": -11.6376
+    },
+    {
+      "event_uid": "train_7813",
+      "actual": -30.0,
+      "predicted": -28.8529,
+      "error": 1.1471
+    },
+    {
+      "event_uid": "train_7850",
+      "actual": -30.0,
+      "predicted": -28.1615,
+      "error": 1.8385
+    },
+    {
+      "event_uid": "train_7898",
+      "actual": -30.0,
+      "predicted": -28.9926,
+      "error": 1.0074
+    },
+    {
+      "event_uid": "train_7914",
+      "actual": -25.765,
+      "predicted": -25.3296,
+      "error": 0.4354
+    },
+    {
+      "event_uid": "train_7948",
+      "actual": -30.0,
+      "predicted": -29.0375,
+      "error": 0.9625
+    },
+    {
+      "event_uid": "train_7971",
+      "actual": -30.0,
+      "predicted": -29.0756,
+      "error": 0.9244
+    },
+    {
+      "event_uid": "train_80",
+      "actual": -12.5072,
+      "predicted": -21.398,
+      "error": -8.8907
+    },
+    {
+      "event_uid": "train_8056",
+      "actual": -30.0,
+      "predicted": -28.9918,
+      "error": 1.0082
+    },
+    {
+      "event_uid": "train_8110",
+      "actual": -14.4181,
+      "predicted": -25.8266,
+      "error": -11.4085
+    },
+    {
+      "event_uid": "train_8136",
+      "actual": -11.4226,
+      "predicted": -19.4769,
+      "error": -8.0543
+    },
+    {
+      "event_uid": "train_8158",
+      "actual": -11.4179,
+      "predicted": -28.0218,
+      "error": -16.6038
+    },
+    {
+      "event_uid": "train_82",
+      "actual": -14.4181,
+      "predicted": -17.5711,
+      "error": -3.153
+    },
+    {
+      "event_uid": "train_8279",
+      "actual": -14.0744,
+      "predicted": -16.8791,
+      "error": -2.8047
+    },
+    {
+      "event_uid": "train_8299",
+      "actual": -30.0,
+      "predicted": -28.6009,
+      "error": 1.3991
+    },
+    {
+      "event_uid": "train_8313",
+      "actual": -7.8611,
+      "predicted": -20.5924,
+      "error": -12.7313
+    },
+    {
+      "event_uid": "train_8339",
+      "actual": -12.0148,
+      "predicted": -17.5731,
+      "error": -5.5583
+    },
+    {
+      "event_uid": "train_8382",
+      "actual": -14.3464,
+      "predicted": -22.9662,
+      "error": -8.6198
+    },
+    {
+      "event_uid": "train_8412",
+      "actual": -30.0,
+      "predicted": -28.7696,
+      "error": 1.2304
+    },
+    {
+      "event_uid": "train_8467",
+      "actual": -30.0,
+      "predicted": -28.8643,
+      "error": 1.1357
+    },
+    {
+      "event_uid": "train_8497",
+      "actual": -30.0,
+      "predicted": -29.0819,
+      "error": 0.9181
+    },
+    {
+      "event_uid": "train_855",
+      "actual": -30.0,
+      "predicted": -27.3333,
+      "error": 2.6667
+    },
+    {
+      "event_uid": "train_8575",
+      "actual": -30.0,
+      "predicted": -28.4723,
+      "error": 1.5277
+    },
+    {
+      "event_uid": "train_8590",
+      "actual": -30.0,
+      "predicted": -28.9756,
+      "error": 1.0244
+    },
+    {
+      "event_uid": "train_8671",
+      "actual": -30.0,
+      "predicted": -28.5264,
+      "error": 1.4736
+    },
+    {
+      "event_uid": "train_8711",
+      "actual": -30.0,
+      "predicted": -27.2992,
+      "error": 2.7008
+    },
+    {
+      "event_uid": "train_8725",
+      "actual": -16.5615,
+      "predicted": -19.5767,
+      "error": -3.0152
+    },
+    {
+      "event_uid": "train_8741",
+      "actual": -30.0,
+      "predicted": -28.7563,
+      "error": 1.2437
+    },
+    {
+      "event_uid": "train_8798",
+      "actual": -30.0,
+      "predicted": -28.7124,
+      "error": 1.2876
+    },
+    {
+      "event_uid": "train_8824",
+      "actual": -30.0,
+      "predicted": -28.8094,
+      "error": 1.1906
+    },
+    {
+      "event_uid": "train_8840",
+      "actual": -29.3508,
+      "predicted": -26.7434,
+      "error": 2.6073
+    },
+    {
+      "event_uid": "train_8880",
+      "actual": -14.2956,
+      "predicted": -21.0691,
+      "error": -6.7736
+    },
+    {
+      "event_uid": "train_8910",
+      "actual": -30.0,
+      "predicted": -27.0082,
+      "error": 2.9918
+    },
+    {
+      "event_uid": "train_8978",
+      "actual": -30.0,
+      "predicted": -28.9508,
+      "error": 1.0492
+    },
+    {
+      "event_uid": "train_8990",
+      "actual": -30.0,
+      "predicted": -29.1579,
+      "error": 0.8421
+    },
+    {
+      "event_uid": "train_90",
+      "actual": -30.0,
+      "predicted": -29.6898,
+      "error": 0.3102
+    },
+    {
+      "event_uid": "train_9025",
+      "actual": -30.0,
+      "predicted": -28.4911,
+      "error": 1.5089
+    },
+    {
+      "event_uid": "train_906",
+      "actual": -30.0,
+      "predicted": -30.0,
+      "error": 0.0
+    },
+    {
+      "event_uid": "train_909",
+      "actual": -30.0,
+      "predicted": -28.4639,
+      "error": 1.5361
+    },
+    {
+      "event_uid": "train_9106",
+      "actual": -30.0,
+      "predicted": -27.8493,
+      "error": 2.1507
+    },
+    {
+      "event_uid": "train_9110",
+      "actual": -30.0,
+      "predicted": -28.958,
+      "error": 1.042
+    },
+    {
+      "event_uid": "train_9138",
+      "actual": -30.0,
+      "predicted": -28.83,
+      "error": 1.17
+    },
+    {
+      "event_uid": "train_9168",
+      "actual": -8.8735,
+      "predicted": -18.354,
+      "error": -9.4805
+    },
+    {
+      "event_uid": "train_9204",
+      "actual": -30.0,
+      "predicted": -28.878,
+      "error": 1.122
+    },
+    {
+      "event_uid": "train_9283",
+      "actual": -30.0,
+      "predicted": -18.7401,
+      "error": 11.2599
+    },
+    {
+      "event_uid": "train_9328",
+      "actual": -30.0,
+      "predicted": -25.1855,
+      "error": 4.8145
+    },
+    {
+      "event_uid": "train_9359",
+      "actual": -17.7055,
+      "predicted": -15.2114,
+      "error": 2.4941
+    },
+    {
+      "event_uid": "train_9383",
+      "actual": -3.502,
+      "predicted": -16.6519,
+      "error": -13.15
+    },
+    {
+      "event_uid": "train_9411",
+      "actual": -4.7131,
+      "predicted": -22.0389,
+      "error": -17.3258
+    },
+    {
+      "event_uid": "train_9466",
+      "actual": -30.0,
+      "predicted": -28.9303,
+      "error": 1.0697
+    },
+    {
+      "event_uid": "train_9497",
+      "actual": -30.0,
+      "predicted": -28.9544,
+      "error": 1.0456
+    },
+    {
+      "event_uid": "train_9534",
+      "actual": -30.0,
+      "predicted": -28.9017,
+      "error": 1.0983
+    },
+    {
+      "event_uid": "train_9570",
+      "actual": -14.1876,
+      "predicted": -22.4289,
+      "error": -8.2413
+    },
+    {
+      "event_uid": "train_959",
+      "actual": -30.0,
+      "predicted": -29.0001,
+      "error": 0.9999
+    },
+    {
+      "event_uid": "train_9649",
+      "actual": -30.0,
+      "predicted": -28.576,
+      "error": 1.424
+    },
+    {
+      "event_uid": "train_968",
+      "actual": -13.7217,
+      "predicted": -27.0961,
+      "error": -13.3743
+    },
+    {
+      "event_uid": "train_9701",
+      "actual": -30.0,
+      "predicted": -27.8686,
+      "error": 2.1314
+    },
+    {
+      "event_uid": "train_9732",
+      "actual": -30.0,
+      "predicted": -28.8348,
+      "error": 1.1652
+    },
+    {
+      "event_uid": "train_9775",
+      "actual": -30.0,
+      "predicted": -28.6139,
+      "error": 1.3861
+    },
+    {
+      "event_uid": "train_9797",
+      "actual": -30.0,
+      "predicted": -30.0,
+      "error": 0.0
+    },
+    {
+      "event_uid": "train_983",
+      "actual": -30.0,
+      "predicted": -28.3585,
+      "error": 1.6415
+    },
+    {
+      "event_uid": "train_9860",
+      "actual": -30.0,
+      "predicted": -28.9834,
+      "error": 1.0166
+    },
+    {
+      "event_uid": "train_9906",
+      "actual": -30.0,
+      "predicted": -28.7221,
+      "error": 1.2779
+    },
+    {
+      "event_uid": "train_9922",
+      "actual": -6.6432,
+      "predicted": -22.2519,
+      "error": -15.6087
+    },
+    {
+      "event_uid": "train_9937",
+      "actual": -30.0,
+      "predicted": -29.3663,
+      "error": 0.6337
+    },
+    {
+      "event_uid": "train_9965",
+      "actual": -24.2125,
+      "predicted": -28.1241,
+      "error": -3.9116
+    },
+    {
+      "event_uid": "train_9999",
+      "actual": -30.0,
+      "predicted": -28.9811,
+      "error": 1.0189
+    }
+  ],
+  "model_name": "lstm",
+  "model_version": "v1.0.0-20261214T154504Z",
+  "feature_schema_version": "esa_cdm_v1",
+  "schema_fingerprint": "b91c3c0731296124",
+  "created_at": "2026-12-14T15:47:54.389681+00:00"
+}

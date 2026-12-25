@@ -1,3 +1,4 @@
+
 # Python / Virtual Environments
 .venv/
 venv/
@@ -37,18 +38,28 @@ backend/logs/
 # Keep active ML models; exclude older versions
 backend/models/*
 !backend/models/.gitkeep
+
+# Allow model family directories
 !backend/models/xgboost/
 !backend/models/lstm/
 !backend/models/transformer/
 
+# XGBoost
 backend/models/xgboost/*
-backend/models/lstm/*
-backend/models/transformer/*
-
+!backend/models/xgboost/active.json
 !backend/models/xgboost/v1.0.0-20261214T154504Z/
+
+# LSTM
+backend/models/lstm/*
+!backend/models/lstm/active.json
 !backend/models/lstm/v1.0.0-20261214T154504Z/
+
+# Transformer
+backend/models/transformer/*
+!backend/models/transformer/active.json
 !backend/models/transformer/v1.0.0-20261214T154504Z/
 
+# Backend Results & Data Store
 backend/results/*
 !backend/results/.gitkeep
 backend/data_store/*
