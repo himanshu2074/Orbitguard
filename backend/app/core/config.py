@@ -1,3 +1,4 @@
+
 """Application configuration using project-relative paths and environment overrides."""
 
 from functools import lru_cache
@@ -11,7 +12,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
 
 class Settings(BaseSettings):
-    """Centralized configuration for OrbitalGuard AI backend."""
+    """Centralized configuration for OrbitGuard AI backend."""
 
     model_config = SettingsConfigDict(
         env_file=str(PROJECT_ROOT / ".env"),
@@ -19,12 +20,17 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    app_name: str = "OrbitalGuard AI"
+    app_name: str = "OrbitGuard AI"
     app_version: str = "0.1.0"
     orbitguard_env: str = "development"
     orbitguard_api_host: str = "127.0.0.1"
     orbitguard_api_port: int = 8000
-    orbitguard_cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
+
+    orbitguard_cors_origins: str = (
+        "http://localhost:5173,"
+        "http://127.0.0.1:5173,"
+        "https://orbitguard-bjr.pages.dev"
+    )
 
     data_raw_dir: str = "data/raw"
     data_processed_dir: str = "data/processed"
@@ -76,7 +82,11 @@ class Settings(BaseSettings):
 
     @property
     def cors_origins_list(self) -> List[str]:
-        return [o.strip() for o in self.orbitguard_cors_origins.split(",") if o.strip()]
+        return [
+            origin.strip()
+            for origin in self.orbitguard_cors_origins.split(",")
+            if origin.strip()
+        ]
 
 
 @lru_cache
