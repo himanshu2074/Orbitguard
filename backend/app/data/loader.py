@@ -118,7 +118,7 @@ def summarize_events(df: pd.DataFrame) -> pd.DataFrame:
 def stream_partition_summaries(
     csv_path: Path,
     partition: str,
-    chunksize: int = 25000,
+    chunksize: int = 5000,
 ) -> List[tuple]:
     """
     Summarize a CSV partition incrementally.
@@ -139,10 +139,20 @@ def stream_partition_summaries(
         chunksize,
     )
 
+    required_columns = [
+        "event_id",
+        "time_to_tca",
+        "miss_distance",
+        "relative_speed",
+        "mission_id",
+        "c_object_type",
+        TARGET_COLUMN,
+    ]
+
     for chunk in pd.read_csv(
         csv_path,
+        usecols=required_columns,
         chunksize=chunksize,
-        low_memory=False,
     ):
         chunk["event_id"] = chunk["event_id"].astype(int)
 
